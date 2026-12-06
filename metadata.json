@@ -1,0 +1,6 @@
+{
+  "name": "snp-photo",
+  "description": "SnapQR — Multi-tenant event photography SaaS administration, subscription billing, manual & webhook payments, QR participant delivery, and photographer workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
